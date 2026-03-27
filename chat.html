@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Medical Portal Assistant</title>
+    <link rel="stylesheet" href="chat.css">
+</head>
+<body>
+
+    <div class="content-wrapper">
+        <h1>Medical Care System</h1>
+        <p>Your health is our priority. Talk to our experts or AI.</p>
+    </div>
+
+    <div class="fab-container" id="fabContainer">
+        <div class="fab-menu" id="fabMenu">
+            <button class="menu-item" onclick="showWindow('list')">
+                <span class="icon">💬</span> Direct Messages
+            </button>
+            <button class="menu-item" onclick="showWindow('ai')">
+                <span class="icon">🤖</span> AI Medical Bot
+            </button>
+        </div>
+        <button class="fab-main" id="fabMain">
+            <span class="icon-plus">+</span>
+        </button>
+    </div>
+
+    <div class="chat-window" id="mainWindow">
+        <div class="window-header">
+            <div class="header-content">
+                <span id="backBtn" class="back-btn" onclick="showWindow('list')">&#8592;</span>
+                <h3 id="windowTitle">Messages</h3>
+            </div>
+            <button class="close-btn" onclick="closeAll()">&times;</button>
+        </div>
+
+        <div id="chatListSection" class="section active">
+            <div class="chat-list" id="chatList"></div>
+        </div>
+
+        <div id="chatBoxSection" class="section">
+            <div class="messages-container" id="messagesContainer"></div>
+            <div class="typing-indicator" id="typingIndicator">AI is thinking<span>.</span><span>.</span><span>.</span></div>
+            <div class="input-area">
+                <input type="text" id="userInput" placeholder="Write a message..." onkeypress="handleKey(event)">
+                <button onclick="handleSendMessage()" id="sendBtn">Send</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="chat.js"></script>
+</body>
+</html>
