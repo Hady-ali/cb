@@ -1,7 +1,6 @@
 // --- CONFIGURATION ---
-const API_KEY = "AIzaSyDqDjrX9HXrTGwVNvWj9yyBrQnAKakRAek";
-const API_URL = `https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent?key=${API_KEY}`;
-
+const API_Key = "AIzaSyDqDjrX9HXrTGwVNvWj9yyBrQnAKakRAek";
+const API_URL = `https://generativelanguage.googleapis.com/v1/models/gemini-pro:generateContent?key=${API_Key}`;
 const contacts = [
     { name: "Dr. Ahmed Salem", last: "Checkup at 4 PM", time: "10:30 AM" },
     { name: "Med Care Reception", last: "Your file is ready", time: "Yesterday" },
